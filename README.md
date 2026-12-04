@@ -30,7 +30,7 @@ The integration was reverse engineered from the 3L Smart Android app. It impleme
 
 ### Manual installation
 
-1. Copy the `three_l_smart` folder into your Home Assistant configuration directory... [See How to copy files](#how-to-copy-files)
+1. Copy the `three_l_smart` folder into your Home Assistant configuration directory .... [See How to copy files](#how-to-copy-files)
 
 ```text
 config/custom_components
