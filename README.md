@@ -2,7 +2,7 @@
 
 A local Bluetooth Low Energy (BLE) integration for 3L Smart motorized blinds with Home Assistant. It controls blinds directly over BLE, without requiring a 3L Smart or Gizwits cloud account.
 
-The integration was reverse engineered from the Android app `com.smart.LLLSmartNew` (v1.6.93, Shenzhen BOFU Smart). It implements the common BLE open/close/stop/position control path used by supported blind models.
+The integration was reverse engineered from the Android app. It implements the common BLE open/close/stop/position control path used by supported blind models.
 
 ## Features
 
