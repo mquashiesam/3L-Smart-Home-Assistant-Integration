@@ -110,14 +110,6 @@ The BLE password used by the protocol is the fixed value:
 
 It is independent of the user’s 3L Smart account UID.
 
-## Protocol Documentation
-
-Detailed reverse-engineering notes, including BLE GATT UUIDs, command framing, authentication behavior, and status notification parsing, are available in:
-
-```text
-PROTOCOL.md
-```
-
 ## Repository Structure
 
 | Path | Purpose |
