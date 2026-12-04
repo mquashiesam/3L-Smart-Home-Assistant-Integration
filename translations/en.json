@@ -1,0 +1,41 @@
+{
+  "title": "3L Smart Blinds",
+  "config": {
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Add 3L Smart blind",
+        "description": "Do you want to add {name} ({address})?",
+        "data": {}
+      },
+      "user": {
+        "title": "Add a 3L Smart blind",
+        "description": "Enter the Bluetooth MAC address shown for the blind in the 3L Smart app.",
+        "data": {
+          "address": "Bluetooth MAC address",
+          "name": "Name"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Enter a valid Bluetooth address."
+    },
+    "abort": {
+      "already_configured": "This blind is already configured.",
+      "no_devices_found": "No nearby 3L Smart blinds were found."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "3L Smart blind options",
+        "description": "The defaults work for most blinds. Change them only if the app uses a different command variant for your model.",
+        "data": {
+          "control_type": "Protocol control type",
+          "position_scale": "Position scale",
+          "invert_position": "Invert position (roller blinds)",
+          "scan_interval": "Poll interval (seconds, 0 = connect only when needed)"
+        }
+      }
+    }
+  }
+}
