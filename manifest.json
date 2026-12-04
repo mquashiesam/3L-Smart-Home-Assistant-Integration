@@ -1,0 +1,190 @@
+{
+  "domain": "three_l_smart",
+  "name": "3L Smart Blinds",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/three-l-smart/ha-three-l-smart",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "0.1.0",
+  "bluetooth": [
+    {
+      "local_name": "ROLLER01"
+    },
+    {
+      "local_name": "ROLLER15Q"
+    },
+    {
+      "local_name": "ROLLER16"
+    },
+    {
+      "local_name": "ROLLER22"
+    },
+    {
+      "local_name": "ROLLER22Q"
+    },
+    {
+      "local_name": "ROLLER22G"
+    },
+    {
+      "local_name": "ROLLER22S"
+    },
+    {
+      "local_name": "ROLLER25"
+    },
+    {
+      "local_name": "ROLLER25AS"
+    },
+    {
+      "local_name": "ROLLER25G"
+    },
+    {
+      "local_name": "ROLLER25Q"
+    },
+    {
+      "local_name": "ROLLER25GQ"
+    },
+    {
+      "local_name": "ROLLER25S"
+    },
+    {
+      "local_name": "ROLLER27Q"
+    },
+    {
+      "local_name": "ROLLER35"
+    },
+    {
+      "local_name": "ROLLER35A"
+    },
+    {
+      "local_name": "ROLLER35Q"
+    },
+    {
+      "local_name": "ROLLER35AG"
+    },
+    {
+      "local_name": "ROLLER35GQ"
+    },
+    {
+      "local_name": "ROLLER35GQC"
+    },
+    {
+      "local_name": "TDBU01"
+    },
+    {
+      "local_name": "TDBU02"
+    },
+    {
+      "local_name": "TDBU24"
+    },
+    {
+      "local_name": "TDBU23Q"
+    },
+    {
+      "local_name": "TDBU24Q"
+    },
+    {
+      "local_name": "TDBU45"
+    },
+    {
+      "local_name": "CELLULAR01"
+    },
+    {
+      "local_name": "CELLULAR02"
+    },
+    {
+      "local_name": "CELLULAR23"
+    },
+    {
+      "local_name": "CELLULAR23Q"
+    },
+    {
+      "local_name": "CELLULAR23GQ"
+    },
+    {
+      "local_name": "CELLULAR24"
+    },
+    {
+      "local_name": "CELLULAR24Q"
+    },
+    {
+      "local_name": "VENETIAN23"
+    },
+    {
+      "local_name": "VENETIAN23Q"
+    },
+    {
+      "local_name": "VENETIAN23G"
+    },
+    {
+      "local_name": "VENETIAN23GQ"
+    },
+    {
+      "local_name": "WOOD01"
+    },
+    {
+      "local_name": "WOOD50"
+    },
+    {
+      "local_name": "WOOD50T"
+    },
+    {
+      "local_name": "WOOD50G"
+    },
+    {
+      "local_name": "WOOD50Q"
+    },
+    {
+      "local_name": "WOOD50GQ"
+    },
+    {
+      "local_name": "VERTICAL01"
+    },
+    {
+      "local_name": "CURTAIN01"
+    },
+    {
+      "local_name": "BO8888"
+    },
+    {
+      "local_name": "BFWX"
+    },
+    {
+      "local_name": "HD0100"
+    },
+    {
+      "local_name": "HD0101"
+    },
+    {
+      "local_name": "HD0300"
+    },
+    {
+      "local_name": "HD0800"
+    },
+    {
+      "local_name": "HD1200"
+    },
+    {
+      "local_name": "HD2900"
+    },
+    {
+      "local_name": "HD3700"
+    },
+    {
+      "local_name": "HD3900"
+    },
+    {
+      "local_name": "TS2600"
+    },
+    {
+      "local_name": "TS2900"
+    },
+    {
+      "local_name": "TS3000"
+    }
+  ]
+}
